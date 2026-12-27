@@ -1,5 +1,7 @@
 # LLM Logical Integrity Benchmark: The "Five Chairs" Paradox
 
+**[Open live demo on Streamlit](https://apsal-five-chairs.streamlit.app/)**
+
 **Author:** Yaswanth Ghanta
 **Date:** Jan 12, 2026
 **Focus:** Adversarial Testing, Sycophancy Mitigation, Logic Constraints
